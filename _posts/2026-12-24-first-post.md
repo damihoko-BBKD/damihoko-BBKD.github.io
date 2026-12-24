@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "번역가에서 PM으로, 왜 AIGOYA를 만들기 시작했나"
+title: "왜 AIGOYA를 만들기 시작했나"
 date: 2026-12-24
 categories: [AIGOYA 제작기]
 tags: [PM, 고령사용자UX, AIGOYA]
 ---
 
-안녕하세요, Daniel입니다. 영한 번역과 글로벌 업무를 해 오다가, 지금은 PM으로 전환하며 고령 사용자를 위한 서비스 AIGOYA를 만들고 있습니다.
+안녕하세요, Daniel입니다. PM을 공부하며 고령 사용자를 위한 서비스 AIGOYA를 기획하고 있습니다.
 
 ## 문제
 
